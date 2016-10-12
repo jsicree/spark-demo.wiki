@@ -1,3 +1,4 @@
-Welcome to the spark-demo wiki!
+Welcome to the spark-demo wiki.
 
-spark-scala-demo - A simple scala project
+### Project List
+* [spark-scala-demo](https://github.com/jsicree/spark-demo/wiki/Spark-Scala-Demo) - A simple scala project
